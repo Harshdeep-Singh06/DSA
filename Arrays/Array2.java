@@ -16,5 +16,9 @@ public class Array2{
         System.out.println("chem: "+marks[1]);
         System.out.println("maths: "+marks[2]);
 
+        // Array length
+
+        System.out.println(marks.length);
+
     }
 }
