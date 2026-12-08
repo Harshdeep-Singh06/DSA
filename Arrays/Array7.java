@@ -1,3 +1,4 @@
+//Pairs in Array: 
 import java.util.*;
 public class Array7{
     public static void printPairs(int numbers[]){
