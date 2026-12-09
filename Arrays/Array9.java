@@ -1,4 +1,4 @@
-// MAX Subarray Sum
+// MAX Subarray Sum [Brute force]
 import java.util.*;
 
 public class Array9 {
